@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ann-Sofi Korpela</title>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bellefair&family=BenchNine:wght@300;400;700&family=Cormorant+Infant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Cormorant+Upright:wght@300;400;500;600;700&family=Forum&family=Instrument+Serif:ital@0;1&family=Libre+Franklin:wght@100..900&family=News+Cycle:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+  <script src="https://kit.fontawesome.com/d5f2370f0f.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-nav.css">
+  <link rel="stylesheet" href="style-sidebar.css">
+  <link rel="stylesheet" href="index-style.css">
+
+
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+    }
+
+    .hero {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    .hero .filters a {
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 600;
+      color: #333;
+      cursor: pointer;
+    }
+
+    .hero .filters a.active {
+      border-bottom: 2px solid #333;
+    }
+
+    .project-section {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+      /* anna vain pystysuuntainen padding */
+      transition: all 0.3s ease;
+      overflow-x: hidden;
+      /* varmuuden vuoksi */
+      background-color: #fff;
+    }
+
+    .project-section:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .project-section img {
+      max-height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .mySwiper img {
+      height: 600px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+      /* keskittää kuvan */
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+  <nav id="topbar" class="d-flex align-items-center px-5 py-4 justify-content-between">
+
+    <div class="topbar-left">
+      <a href="index.html">ANN-SOFI KORPELA</a>
+    </div>
+
+    <!-- Center group -->
+    <!--<div class="topbar-center d-flex align-items-center gap-5">
+    </div> -->
+
+    <!-- Right corner -->
+    <ul class="nav topbar-right d-flex gap-3">
+      <li class="nav-item">
+        <a class="nav-link" href="tyonaytteet.html">töitäni</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">tietoa minusta</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" id="sidebar-trigger" href="#">ota yhteyttä</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">FI | EN</a>
+      </li>
+    </ul>
+
+  </nav>
+
+
+
+
+  <!-- TÄHÄN TULEE ABOUT ME (ja myöhemmin samanlainen CONTACT-OSIO!) Javascript, joka vetää 100vw esiin värikästaustaisen SIVUN. -->
+
+  <aside id="sidebar">
+
+    <nav id="topbar2" class="d-flex align-items-center px-5 py-4 justify-content-between">
+      <div class="topbar-left">
+        <a href="#">OTA YHTEYTTÄ</a>
+      </div>
+      <ul class="nav topbar-right d-flex gap-3">
+        <li class="nav-item">
+          <a class="nav-link" id="sidebar-close" href="#">takaisin</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">FI | EN</a>
+        </li>
+      </ul>
+
+    </nav>
+
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis ac lorem ut leo convallis sodales.
+
+
+    <div class="sidebar-nav">
+      <div class="sidebar-item">
+        <section class="container-fluid">
+          <span>
+            <div class="row align-items-center">
+              <div class="col-md-8">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis ac lorem ut leo convallis sodales.
+              </div>
+              <div class="col-md-4">
+                <h1></h1>
+                <p></p>
+              </div>
+            </div>
+          </span>
+        </section>
+      </div>
+    </div>
+
+
+    <!-- SIDEBAR FOOTER:
+       <div class="sidebar-footer">
+        <a href="" class="sidebar-link">
+          vimppa linkki
+        </a>
+      </div>-->
+  </aside>
+
+
+
+  <!-- HERO + SUODATUS -->
+  <section class="hero">
+    <h1>Töitäni</h1>
+    <div class="filters mt-3">
+      <a class="active" data-filter="all">Näytä kaikki</a>
+      <a data-filter="selain">Selainohjelmointi</a>
+      <a data-filter="wordpress">WordPress</a>
+      <a data-filter="csharp">C#</a>
+    </div>
+  </section>
+
+
+  <!-- PROJEKTIT -->
+
+
+  <section class="project-section selain d-flex container-fluid">
+    <div class="row w-100">
+      <div class="col-md-8">
+        <div class="swiper-container-wrapper position-relative">
+          <div class="swiper-button-prev custom-swiper-button-prev"></div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+              <!-- eka tuote -->
+              <div class="swiper-slide">
+                <div class="index-product">
+                  <a href="#"><img src="kuvat/summitsupply_etusivu1.png"></a>
+                  <br><br>
+                  <h3><a href="#"></a></h3>
+                  <p>Hehkuvan värinen kevyttoppaliivi lämmittää välikausina.</p>
+                  <a href="#">Katso lisää</a>
+                  <br>
+                </div>
+              </div>
+
+              <!-- toka tuote -->
+              <div class="swiper-slide">
+                <div class="index-product">
+                  <a href="#"><img src="kuvat/summitsupply_etusivu2.png"></a>
+                  <br><br>
+                  <h3><a href="#"></a></h3>
+                  <p>Hehkuvan värinen kevyttoppaliivi lämmittää välikausina.</p>
+                  <a href="#">Katso lisää</a>
+                  <br>
+                </div>
+              </div>
+
+              <!-- kolmas tuote -->
+              <div class="swiper-slide">
+                <div class="index-product">
+                  <a href="#"><img src="kuvat/summitsupply_tuotesivu.png"></a>
+                  <br><br>
+                  <h3><a href="#"></a></h3>
+                  <p>Hehkuvan värinen kevyttoppaliivi lämmittää välikausina.</p>
+                  <a href="#">Katso lisää</a>
+                  <br>
+                </div>
+              </div>
+
+              <!-- neljäs tuote -->
+              <div class="swiper-slide">
+                <!-- kolmas tuote -->
+                <div class="index-product">
+                  <a href="#"><img src="kuvat/summitsupply_ostoskori.png"></a>
+                  <br><br>
+                  <h3><a href="#"></a></h3>
+                  <p>Hehkuvan värinen kevyttoppaliivi lämmittää välikausina.</p>
+                  <a href="#">Katso lisää</a>
+                  <br>
+                </div>
+              </div>
+            </div> <!-- Swiper wrapper -->
+            <div class="swiper-pagination"></div>
+          </div><!-- Swiper myswiper -->
+          <div class="swiper-button-next custom-swiper-button-next"></div>
+        </div>
+        <a href="#" class="buttonform">Katso kaikki
+          takit</a>
+      </div>
+
+
+
+
+      <div class="col-md-4">
+        <h2>Selainprojekti 1</h2>
+        <p>Lyhyt kuvaus projektista: mitä teit, millä teknologioilla ja mitä opit.</p>
+        <a href="projekti1.html" class="btn btn-primary">Lue lisää</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section wordpress d-flex container-fluid">
+    <div class="row align-items-center w-100">
+      <div class="col-md-6">
+        <img src="kuvat/projekti2.jpg" alt="WordPress-sivusto">
+      </div>
+      <div class="col-md-6">
+        <h2>WordPress-sivusto</h2>
+        <p>WordPress-pohjainen toteutus asiakkaalle. Mukana teemamuokkaukset ja laajennokset.</p>
+        <a href="projekti2.html" class="btn btn-primary">Lue lisää</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section csharp d-flex container-fluid">
+    <div class="row align-items-center w-100">
+      <div class="col-md-6">
+        <img src="kuvat/projekti3.jpg" alt="C#-sovellus">
+      </div>
+      <div class="col-md-6">
+        <h2>C#-sovellus</h2>
+        <p>Esimerkki Windows Forms -ohjelmasta, jossa käsiteltiin tietokantayhteyksiä.</p>
+        <a href="projekti3.html" class="btn btn-primary">Lue lisää</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script> // PROJEKTIEN SUODATUS: 
+    $(document).ready(function () {
+      $(".filters a").on("click", function () {
+        var filter = $(this).data("filter");
+
+        $(".filters a").removeClass("active");
+        $(this).addClass("active");
+
+        if (filter === "all") {
+          $(".project-section").show();
+        } else {
+          $(".project-section").hide();
+          $("." + filter).show();
+        }
+      });
+    });
+  </script>
+
+  <script> // SCROLLAA EKAAN TYÖHÖN SUODATUKSEN JÄLKEEN:
+    $(document).ready(function () {
+      $(".filters a").on("click", function (e) {
+        e.preventDefault();
+        var filter = $(this).data("filter");
+
+        $(".filters a").removeClass("active");
+        $(this).addClass("active");
+
+        if (filter === "all") {
+          $(".project-section").show();
+        } else {
+          $(".project-section").hide();
+          $("." + filter).show();
+        }
+
+        // smooth-scroll ensimmäiseen näkyvään projektiin
+        var firstVisible = $(".project-section:visible").first();
+        if (firstVisible.length) {
+          $('html, body').animate({
+            scrollTop: firstVisible.offset().top
+          }, 600); // 600ms = 0.6s scrollaus
+        }
+      });
+    });
+  </script>
+
+
+  <!-- normaali versio karusellista : 
+  <script>
+    const swiper = new Swiper(".mySwiper", {
+      loop: true,
+      slidesPerView: 2,
+      spaceBetween: 30,
+      navigation: {
+        nextEl: ".custom-swiper-button-next",
+        prevEl: ".custom-swiper-button-prev"
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+      },
+    });
+  </script>
+-->
+
+
+  <!-- Breakpoints versio karusellista -->
+  <script>
+    const swiper = new Swiper(".mySwiper", {
+      loop: true,
+      slidesPerView: "auto",   // näyttää niin monta kuin mahtuu
+      spaceBetween: 20,        // oletusväli, voidaan säätää breakpointeilla
+      centeredSlides: false,   // ei keskity slidejen keskelle
+      navigation: {
+        nextEl: ".custom-swiper-button-next",
+        prevEl: ".custom-swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        320: {   // pienet näytöt (puhelin)
+          spaceBetween: 10,
+        },
+        768: {   // tablet
+          spaceBetween: 15,
+        },
+        1200: {  // isot näytöt
+          spaceBetween: 30,
+        }
+      }
+    });
+  </script>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

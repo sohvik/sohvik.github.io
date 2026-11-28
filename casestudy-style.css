@@ -1,0 +1,236 @@
+.intro-wrapper {
+    display: grid;
+    grid-template-rows: auto auto;
+    justify-items: center;
+    align-content: center;
+    row-gap: 4rem;
+    width: 100%;
+    /*min-height: 100vh;*/
+    height: fit-content;
+    min-height: 80vh;
+    padding: 3rem;
+    transition: all 0.3s ease;
+    overflow-x: hidden;
+    border-bottom: 1px solid #ccc;
+}
+
+@media (max-width: 950px) {
+    .intro-wrapper {
+        padding-top: 6rem;
+        row-gap: 2rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .intro-wrapper {
+        padding-top: 9rem;
+        row-gap: 2rem;
+    }
+}
+
+.project-intro {
+    background-color: #fff;
+    width: 90%;
+    padding: 3rem;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    margin: 0;
+    margin-top: 4rem;
+    font-size: 1rem;
+    line-height: 190%;
+}
+
+@media (max-width: 700px) {
+    .project-intro {
+    width: 90%;
+    }
+}
+
+
+.project-intro h4 {
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-size: 1rem;
+}
+
+.project-intro ul {
+    list-style: none;
+    /* remove default bullets */
+    padding-left: 0;
+
+    line-height: 200%;
+}
+
+.project-intro li {
+    position: relative;
+    padding-left: 1.8em;
+}
+
+.techniques-list li::before {
+    content: "\f14a";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+    font-size: 1.1rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: rgb(84, 84, 213);
+}
+
+.date-list li::before {
+    content: "\f274";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+    font-size: 1.1rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: rgb(84, 84, 213);
+}
+
+
+.btn-group {
+    display: flex;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media (max-width: 800px) {
+    .btn-group .btn {
+        flex-direction: column;
+        justify-content: center;
+        margin: 10px;
+    }
+}
+
+
+.video-wrapper-inframes .intro-wrapper {
+    position: relative;
+    z-index: 1;
+    /* brings content above the video */
+    color: #111;
+}
+
+.project-link {
+    width: 100%;
+    text-align: center;
+    display: block;
+    margin-top: 2rem;
+}
+
+.mySwiper img {
+    /*height: 800px;*/
+    height: 80vh;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    /* keskittää kuvan */
+}
+
+
+.swiper {
+    width: 100%;
+    max-width: 100%;
+    padding-top: 1rem;
+    box-sizing: border-box;
+    border-right: 1px solid #ccc;
+    border-left: 1px solid #ccc;
+
+}
+
+.swiper-wrapper {
+    display: flex;
+
+}
+
+.swiper-slide {
+    width: auto;
+    flex-shrink: 0;
+    margin: 2rem 0;
+}
+
+.swiper-container-wrapper {
+    width: 100%;
+}
+
+
+
+.swiper-pagination {
+    margin-top: 1rem;
+    position: relative;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #000 !important;
+}
+
+.swiper-container-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-swiper-button-prev,
+.custom-swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #fff;
+    /* optional background */
+    border-radius: 100%;
+    border: 1px solid #ccc;
+    width: 30px;
+    height: 30px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    /* arrow color */
+    box-shadow: inset -2px -5px 10px #fff, 2px 5px 8px transparent;
+}
+
+.custom-swiper-button-prev {
+    left: -30px;
+    /* move it outside to the left */
+}
+
+.custom-swiper-button-next {
+    right: -30px;
+    /* move it outside to the right */
+}
+
+.custom-swiper-button-prev:hover,
+.custom-swiper-button-next:hover {
+    box-shadow: inset 2px 5px 8px #fafafa, inset -1px -3px 5px #fafafa;
+    background-color: #fafafa;
+    color: #333;
+}
+
+
+.link-black a {
+    color: #222;
+}
+
+.modal-backdrop.show {
+    opacity: 0.8;
+    /* tummempi overlay */
+}
+
+.modal-backdrop {
+    z-index: 3000;
+    /* korkeampi kuin topbar 2999 */
+}
+
+.modal {
+    z-index: 3001;
+}

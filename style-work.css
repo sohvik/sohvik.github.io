@@ -1,0 +1,13 @@
+
+.work-template-1 {
+  display: flex;
+  background-color: #f7f7f7;
+  /* Make the section a flex container */
+  align-items: center;
+  /* Center content vertically */
+  justify-content: center;
+  /* Optional: center horizontally if you want */
+  min-height: 100vh;
+  padding: 2rem;
+  color: #000;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My first Vue page</title>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <style>
+        .pinkBG {
+            background-color: lightpink;
+        }
+        .greenBG {
+            background-color: greenyellow;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <div v-bind:class="vueClass">
+            {{ message }} <br>
+            {{'Random number: ' + Math.ceil(Math.random()*6) }}
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+        const app = Vue.createApp({
+            data() {
+                return {
+                    vueClass: "greenBG",
+                    message: "Hello World!"
+                }
+            }
+        })
+        app.mount('#app')
+
+    </script>
+
+</body>
+
+</html>

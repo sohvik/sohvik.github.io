@@ -1,0 +1,172 @@
+@font-face {
+    font-family: gravity;
+    src: url(Fontit/Gravity-Book.otf);
+}
+
+/* TÄHÄN TULEE VÄRIÄ MUUTTAVAN NAVBARIN KOODI: */
+
+
+#topbar.past-main {
+    background-color: #b83a1eda;
+    color: #FFAEDD;
+}
+
+#topbar.past-main a {
+    color: #FFAEDD;
+}
+
+
+#topbar.past-main-2 {
+    background-color: #fbf8f1da;
+    /* same as #below-main-2 background */
+    color: #000;
+    /* adjust text color for contrast */
+}
+
+#topbar.past-main-2 a {
+    color: #000;
+}
+
+
+#sidebar-trigger.past-main {
+    border: 1px solid #FFAEDD !important;
+}
+
+
+
+#topbar {
+    /* background: #c0dad3; Sama kuin taustaväri */
+    /* background-color: #c0dad3da; SALVIA */
+    background-color: transparent;
+    font-family: 'Fahkwang';
+    z-index: 2999;
+    backdrop-filter: blur(10px);
+    color: #000000;
+    border-bottom: 1px solid #8c8c8c;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* stays above content */
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    transition: 0.1s;
+    /* box-shadow: 0px 0px 20px#00000020; */
+}
+
+
+#topbar2 {
+    background: #ffcc00;
+    font-family: 'Fahkwang';
+    z-index: 3002;
+    /* backdrop-filter: blur(20px); */
+    color: #000000;
+    /*border-bottom: 1px solid #000000;*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* stays above content */
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    transition: 0s;
+}
+
+
+
+
+#topbar a {
+    font-family: "Fahkwang";
+    transition: 0.2s ease-in-out;
+    z-index: 2999;
+}
+
+#topbar a:hover {}
+
+
+/* VÄRINVAIHTO LOPPUU */
+
+.topbar-left,
+.topbar-center,
+.topbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.topbar-left {}
+
+
+
+
+.topbar-center a:hover {}
+
+
+.topbar-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    /* spacing between PORTFOLIO and name */
+}
+/*
+.topbar-left a {
+    font-family: 'Fahkwang' !important;
+    font-weight: 300;
+    color: #444;
+}*/
+
+#logo {
+    font-family: 'Marcellus' !important;
+    text-transform: capitalize;
+    font-weight: 500;
+    color: #000;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    text-transform: lowercase;
+    /*text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-color: #444;
+    text-decoration-thickness: 1px;*/
+}
+
+.topbar-right {
+    gap: 2rem;
+    z-index: 2999;
+    /* spacing between right links */
+
+}
+
+.topbar-right {
+    font-family: 'Fahkwang' !important;
+    font-weight: 300;
+    color: #444;
+}
+
+#sidebar-trigger {
+    color: #b83a1e;
+}
+
+#sidebar-trigger a {
+    color: #fff;
+}
+
+#sidebar-close {
+    border: 1px solid #000;
+    border-radius: 30px;
+}
+
+.nav-link {
+    color: #000000;
+    padding: 5px 8px 5px 8px;
+}
+
+.nav-link span {
+
+    font-weight: 400;
+    font-style: normal;
+    padding-left: 5px;
+}
+
+.deco-i span {
+    font-family: 'Cormorant Infant';
+}
