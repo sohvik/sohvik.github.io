@@ -89,40 +89,49 @@
 
 
 
-  <main class="wrapper">
+  <main class="wrapper" id="smooth-wrapper">
     <!-- Hero Section -->
 
+    <div id="smooth-content">
+      
+      <section class="hero-sectionX container-fluid" data-color="#ECEBE9"> <!-- id=main -->
 
 
-    <section class="hero-sectionX container-fluid" data-color="#ECEBE9"> <!-- id=main -->
-      <!--<div class="row align-items-center">-->
-      <div class="row align-items-center">
-        <div class="hero-textX col-md-12">
+
+
+        <!--<div class="row align-items-center">-->
+        <div class="row align-items-center">
+          <div class="hero-textX col-md-12">
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
 
 
-    <section class="myProjects container-fluid" id="mywork" data-color="#ECEBE9">
-      <!--<div class="row align-items-center">-->
-      <div class="row align-items-center">
-        <div class="hero-textX col-md-12">
-          <div class="hero">
-            <h2>Projektejani</h2>
-            <div class="filters mt-3">
-              <button data-filter="All">Kaikki</button>
-              <button data-filter="Web">Web</button>
-              <button data-filter="Backend">Backend</button>
-              <button data-filter="Frontend">Frontend</button>
+      <section class="myProjects container-fluid" id="mywork" data-color="#ECEBE9">
+        <!--<div class="row align-items-center">-->
+        <div class="row align-items-center">
+          <div class="hero-textX col-md-12">
+            <div class="hero">
+
+
+
+              <h2>Projektejani</h2>
+
+
+              <div class="filters mt-3">
+                <button data-filter="All">Kaikki</button>
+                <button data-filter="Web">Web</button>
+                <button data-filter="Backend">Backend</button>
+                <button data-filter="Frontend">Frontend</button>
+              </div>
+
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
 
-        
       <article class="project">
         <div class="video-wrapper-inframes">
           <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
@@ -290,98 +299,100 @@
         </section>
       </div>
 
-    </section>
-    <!-- Gsap-animaatiot loppuu -->
+      </section>
+      <!-- Gsap-animaatiot loppuu -->
 
 
-    <!-- Tietoa minusta -osio -->
-    <div class="shadow-wrapper-white">
-      <div class="element"></div>
+      <!-- Tietoa minusta -osio -->
+      <div class="shadow-wrapper-white">
+        <div class="element"></div>
 
-      <section class="project-section index-contact container-fluid d-flex align-items-center" id="aboutme"
-        data-color="#fff">
+        <section class="project-section index-contact container-fluid d-flex align-items-center" id="aboutme"
+          data-color="#fff">
+          <div class="row w-100">
+            <div class="col-md-6">
+
+              <h1>Tietoa minusta</h1>
+              <h2>Sub-header h2</h2>
+              <h3>Sub-header h3</h3>
+              <p>Täytä kentät huolellisesti </p>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <div class="img-container">
+                <img src="kuvat/self.jpg" alt="About me">
+              </div>
+
+            </div>
+
+
+          </div>
+        </section>
+      </div> <!-- Tietoa minusta -osio loppuu -->
+
+
+
+
+
+      <!-- Call to Action -osio -->
+      <section class="index-contact container-fluid d-flex align-items-center" id="contact" data-color="#ECEBE9">
         <div class="row w-100">
+
           <div class="col-md-6">
 
-            <h1>Tietoa minusta</h1>
+            <h1>Ota yhteyttä</h1>
             <h2>Sub-header h2</h2>
             <h3>Sub-header h3</h3>
             <p>Täytä kentät huolellisesti </p>
 
           </div>
 
-
           <div class="col-md-6">
 
-            <div class="img-container">
-              <img src="kuvat/self.jpg" alt="About me">
-            </div>
+            <form action="/action_page.php">
+              <div class="mb-3">
+                <label for="fname">Etunimi:</label>
+                <input type="text" class="form-field" id="fname" name="fname" placeholder="Etunimi">
+              </div>
+
+              <div class="mb-3">
+                <label for="lname">Sukunimi:</label>
+                <input type="text" class="form-field" id="lname" name="lname" placeholder="Sukunimi">
+              </div>
+
+              <div class="mb-3">
+                <label for="lname">Sähköposti:</label>
+                <input type="email" class="form-field" id="email" name="email" placeholder="Sähköposti">
+              </div>
+
+              <div class="mb-3">
+                <label for="message">Viestisi:</label>
+                <textarea class="form-field" name="message" rows="5" placeholder="Kirjoita viestisi tähän"></textarea>
+              </div>
+
+              <input type="submit" class="btn btn-primary" value="Lähetä">
+            </form>
+
 
           </div>
-
-
         </div>
+      </section> <!-- Call to Action -osio loppuu -->
+
+
+      <!-- Footer -->
+      <!--<section class="footer-section" data-color="rgb(130, 130, 250, 0.8)">-->
+      <section class="footer-section">
+        <footer>
+          <p>&copy; 2025 Ann-Sofi Korpela</p>
+        </footer>
       </section>
-    </div> <!-- Tietoa minusta -osio loppuu -->
 
 
 
-
-
-    <!-- Call to Action -osio -->
-    <section class="index-contact container-fluid d-flex align-items-center" id="contact" data-color="#ECEBE9">
-      <div class="row w-100">
-
-        <div class="col-md-6">
-
-          <h1>Ota yhteyttä</h1>
-          <h2>Sub-header h2</h2>
-          <h3>Sub-header h3</h3>
-          <p>Täytä kentät huolellisesti </p>
-
-        </div>
-
-        <div class="col-md-6">
-
-          <form action="/action_page.php">
-            <div class="mb-3">
-              <label for="fname">Etunimi:</label>
-              <input type="text" class="form-field" id="fname" name="fname" placeholder="Etunimi">
-            </div>
-
-            <div class="mb-3">
-              <label for="lname">Sukunimi:</label>
-              <input type="text" class="form-field" id="lname" name="lname" placeholder="Sukunimi">
-            </div>
-
-            <div class="mb-3">
-              <label for="lname">Sähköposti:</label>
-              <input type="email" class="form-field" id="email" name="email" placeholder="Sähköposti">
-            </div>
-
-            <div class="mb-3">
-              <label for="message">Viestisi:</label>
-              <textarea class="form-field" name="message" rows="5" placeholder="Kirjoita viestisi tähän"></textarea>
-            </div>
-
-            <input type="submit" class="btn btn-primary" value="Lähetä">
-          </form>
-
-
-        </div>
-      </div>
-    </section> <!-- Call to Action -osio loppuu -->
-
-
-    <!-- Footer -->
-    <!--<section class="footer-section" data-color="rgb(130, 130, 250, 0.8)">-->
-    <section class="footer-section">
-      <footer>
-        <p>&copy; 2025 Ann-Sofi Korpela</p>
-      </footer>
-    </section>
-
-
+    </div>
 
 
 

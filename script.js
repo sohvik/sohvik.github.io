@@ -38,6 +38,17 @@ document.addEventListener("DOMContentLoaded", (event) => {
   gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrollToPlugin, SplitText, TextPlugin)
   // gsap code here!gsap.registerPlugin(ScrollTrigger);
 
+  // Smooth scroll testi
+  let smoother = ScrollSmoother.create({
+    smooth: 1.2,
+    smoothTouch: 0.1,
+    ease: "expo",
+    speed: 1.3,
+    effects: true,
+  });
+
+  // Scroll-efektit teksteissä, projektien otsikoiden yllä
+
   gsap.utils.toArray(".project-section .project-desc h3").forEach((heading) => {
     gsap.from(heading, {
       opacity: 0,
