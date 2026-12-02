@@ -23,6 +23,14 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+  <!-- ScrollSmoother requires ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/TextPlugin.min.js"></script>
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="index-style.css">
@@ -85,6 +93,7 @@
     <!-- Hero Section -->
 
 
+
     <section class="hero-sectionX container-fluid" data-color="#ECEBE9"> <!-- id=main -->
       <!--<div class="row align-items-center">-->
       <div class="row align-items-center">
@@ -92,7 +101,6 @@
         </div>
       </div>
     </section>
-
 
 
 
@@ -113,172 +121,177 @@
       </div>
     </section>
 
-    <div class="video-wrapper-inframes">
-      <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
-        Your browser does not support the video tag.
-      </video>
-      <section class="project-section" data-color="#fff" data-category="Web,Backend">
-        <div class="d-flex container-fluid">
-          <!--id="below-main-2"-->
-          <div class="row w-100 project-row">
+
+        
+      <article class="project">
+        <div class="video-wrapper-inframes">
+          <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
+            Your browser does not support the video tag.
+          </video>
+          <section class="project-section" data-color="#fff" data-category="Web,Backend">
+            <div class="d-flex container-fluid">
+              <!--id="below-main-2"-->
+              <div class="row w-100 project-row">
 
 
-            <div class="col-lg-8">
+                <div class="col-lg-8">
 
-              <div class="video-container">
-                <div class="index-product">
+                  <div class="video-container">
+                    <div class="index-product">
 
-                  <div class="video-overlay">
-                    <p class="video-description">
-                      <a href="projektit/summit-supply.html">Lue lisää</a>
-                    </p>
+                      <div class="video-overlay">
+                        <p class="video-description">
+                          <a href="projektit/summit-supply.html">Lue lisää</a>
+                        </p>
+                      </div>
+
+                      <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" autoplay muted loop>
+                        Your browser does not support the video tag.
+                      </video>
+                    </div>
                   </div>
 
-                  <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" autoplay muted loop>
-                    Your browser does not support the video tag.
-                  </video>
+
+                </div> <!-- ensimmäinen column loppuu -->
+
+
+
+                <div class="col-lg-4 project-desc">
+
+
+                  <h3>Verkkokauppa</h3>
+                  <h1>Summit Supply</h1>
+                  <br>
+                  <a href="https://geronimo.okol.org/~annkor/verkkokauppa/index.php" target="_blank">Vieraile
+                    sivustolla</a>
+                  <p><i>Verkkokauppan toteutus</i>
+                    <br>
+                    <i>Backend & Frontend</i>
+                    <br>
+                    <br>
+                  </p>
+
+                  <a class="btn" href="projektit/summit-supply.html">Lue lisää
+                    <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
+
                 </div>
+
               </div>
-
-
-            </div> <!-- ensimmäinen column loppuu -->
-
-
-
-            <div class="col-lg-4 project-desc">
-
-
-              <h3>Verkkokauppa</h3>
-              <h1>Summit Supply</h1>
-              <br>
-              <a href="https://geronimo.okol.org/~annkor/verkkokauppa/index.php" target="_blank">Vieraile sivustolla</a>
-              <p><i>Verkkokauppan toteutus</i>
-                <br>
-                <i>Backend & Frontend</i>
-                <br>
-                <br>
-              </p>
-
-              <a class="btn" href="projektit/summit-supply.html">Lue lisää
-                <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
-
-            </div>
-
-          </div>
-      </section>
-    </div>
-
-
-
-    <div class="video-wrapper-inframes">
-      <video src="kuvat/inframes_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
-        Your browser does not support the video tag.
-      </video>
-
-      <section class="project-section" data-color="#ECEBE9" data-category="Frontend">
-        <div class="d-flex container-fluid">
-          <div class="row w-100 project-row">
-
-            <div class="col-lg-4 project-desc">
-
-
-              <h3>Wordpress-kotisivut</h3>
-              <h1>In Frames</h1>
-              <br>
-              <a href="https://geronimo.okol.org/~annkor/wordpress/" target="_blank">Vieraile sivustolla</a>
-              <p><i>Wordpress-sivuston luonti</i>
-                <br>
-                <br>
-              </p>
-              <a class="btn" href="inframes.html">Lue lisää
-                <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
-
-            </div>
-
-
-
-            <div class="col-lg-8">
-
-              <div class="video-container">
-
-
-                <div class="index-product">
-
-                  <div class="video-overlay">
-                    <p class="video-description">
-                      <a href="inframes.html">Lue lisää</a>
-                    </p>
-                  </div>
-
-                  <video src="kuvat/inframes_video.mp4" poster="cover-photo.jpg" id="swiperImg" autoplay muted loop>
-                    Your browser does not support the video tag.
-                  </video>
-                </div>
-              </div>
-
-            </div>
-
-
-          </div>
+          </section>
         </div>
-      </section>
-    </div>
+      </article>
 
 
+      <div class="video-wrapper-inframes">
+        <video src="kuvat/inframes_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
+          Your browser does not support the video tag.
+        </video>
 
-    <div class="video-wrapper-inframes">
-      <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
-        Your browser does not support the video tag.
-      </video>
-      <section class="project-section" data-color="#fff" data-category="Web,Backend">
-        <div class="d-flex container-fluid">
-          <!--id="below-main-2"-->
-          <div class="row w-100 project-row">
+        <section class="project-section" data-color="#ECEBE9" data-category="Frontend">
+          <div class="d-flex container-fluid">
+            <div class="row w-100 project-row">
+
+              <div class="col-lg-4 project-desc">
 
 
-            <div class="col-lg-8">
+                <h3>Wordpress-kotisivut</h3>
+                <h1>In Frames</h1>
+                <br>
+                <a href="https://geronimo.okol.org/~annkor/wordpress/" target="_blank">Vieraile sivustolla</a>
+                <p><i>Wordpress-sivuston luonti</i>
+                  <br>
+                  <br>
+                </p>
+                <a class="btn" href="inframes.html">Lue lisää
+                  <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
 
-              <div class="video-container">
-                <div class="index-product">
-
-                  <div class="video-overlay">
-                    <p class="video-description">
-                      <a href="projektit/duo-color-palette-designer.html">Lue lisää</a>
-                    </p>
-                  </div>
-
-                  <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" autoplay muted loop>
-                    Your browser does not support the video tag.
-                  </video>
-                </div>
               </div>
 
 
-            </div> <!-- ensimmäinen column loppuu -->
+
+              <div class="col-lg-8">
+
+                <div class="video-container">
 
 
+                  <div class="index-product">
 
-            <div class="col-lg-4 project-desc">
+                    <div class="video-overlay">
+                      <p class="video-description">
+                        <a href="inframes.html">Lue lisää</a>
+                      </p>
+                    </div>
 
+                    <video src="kuvat/inframes_video.mp4" poster="cover-photo.jpg" id="swiperImg" autoplay muted loop>
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
 
-              <h3>Windows Frames -sovellus</h3>
-              <h1>Duo Color Palette</h1>
-              <br>
-              <p><i>Oman sovelluksen suunnittelu & toteutus</i>
-                <br>
-                <br>
-              </p>
+              </div>
 
-              <a class="btn" href="inframes.html">Lue lisää
-                <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
 
             </div>
-
           </div>
-      </section>
-    </div>
+        </section>
+      </div>
 
 
+
+      <div class="video-wrapper-inframes">
+        <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" id="wrapperVideo" autoplay muted loop>
+          Your browser does not support the video tag.
+        </video>
+        <section class="project-section" data-color="#fff" data-category="Web,Backend">
+          <div class="d-flex container-fluid">
+            <!--id="below-main-2"-->
+            <div class="row w-100 project-row">
+
+
+              <div class="col-lg-8">
+
+                <div class="video-container">
+                  <div class="index-product">
+
+                    <div class="video-overlay">
+                      <p class="video-description">
+                        <a href="projektit/duo-color-palette-designer.html">Lue lisää</a>
+                      </p>
+                    </div>
+
+                    <video src="kuvat/summitsupply_video.mp4" poster="cover-photo.jpg" autoplay muted loop>
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
+
+
+              </div> <!-- ensimmäinen column loppuu -->
+
+
+
+              <div class="col-lg-4 project-desc">
+
+
+                <h3>Windows Frames -sovellus</h3>
+                <h1>Duo Color Palette</h1>
+                <br>
+                <p><i>Oman sovelluksen suunnittelu & toteutus</i>
+                  <br>
+                  <br>
+                </p>
+
+                <a class="btn" href="inframes.html">Lue lisää
+                  <i class="fa-solid fa-chevron-right btn-chevron"></i></a>
+
+              </div>
+
+            </div>
+        </section>
+      </div>
+
+    </section>
+    <!-- Gsap-animaatiot loppuu -->
 
 
     <!-- Tietoa minusta -osio -->
