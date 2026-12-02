@@ -15,7 +15,6 @@ html {
 
 
 body {
-  font-family: 'Marcellus';
   font-family: 'Raleway';
   background-color: #ECEBE9;
   line-height: 1.6;
@@ -67,20 +66,20 @@ a {
   justify-content: center;
   /* Optional: center horizontally if you want */
   width: 100%;
-  min-height: 110vh;
+  min-height: 70vh;
   padding: 2rem;
   padding-top: 80px;
   border-bottom: 1px solid #ccc;
 
 
-  background:
+  /*background:
     linear-gradient(to bottom, #ffffff4f 30%, #ECEBE9 100%),
     linear-gradient(to left,
       rgba(218, 197, 169, 0.3) 60%,
       transparent 100%),
     linear-gradient(to right,
       rgba(130, 130, 250, 0.2) 10%,
-      transparent 100%);
+      transparent 100%);*/
 
 }
 

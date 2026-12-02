@@ -38,12 +38,14 @@
     /* background: #c0dad3; Sama kuin taustaväri */
     /* background-color: #c0dad3da; SALVIA */
     background-color: transparent;
-    font-family: 'Fahkwang';
+    font-family: 'Raleway';
     z-index: 2999;
     backdrop-filter: blur(10px);
     color: #000000;
     border-bottom: 1px solid #8c8c8c;
     position: fixed;
+    letter-spacing: 1px;
+    font-weight: 600;
     top: 0;
     left: 0;
     width: 100%;
@@ -77,9 +79,11 @@
 
 
 #topbar a {
-    font-family: "Fahkwang";
+    font-family: "Raleway";
     transition: 0.2s ease-in-out;
     z-index: 2999;
+    letter-spacing: 1px;
+    font-weight: 400;
 }
 
 #topbar a:hover {}
@@ -116,13 +120,13 @@
 }*/
 
 #logo {
-    font-family: 'Marcellus' !important;
+    font-family: 'Raleway' !important;
     text-transform: capitalize;
     font-weight: 500;
     color: #000;
     font-size: 1.1rem;
     letter-spacing: 1px;
-    text-transform: lowercase;
+    text-transform: uppercase;
     /*text-decoration: underline;
     text-underline-offset: 6px;
     text-decoration-color: #444;
@@ -137,7 +141,7 @@
 }
 
 .topbar-right {
-    font-family: 'Fahkwang' !important;
+    font-family: 'Raleway' !important;
     font-weight: 300;
     color: #444;
 }
