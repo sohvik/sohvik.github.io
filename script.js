@@ -38,6 +38,11 @@ document.addEventListener("DOMContentLoaded", (event) => {
   gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrollToPlugin, SplitText, TextPlugin)
   // gsap code here!gsap.registerPlugin(ScrollTrigger);
 
+ScrollTrigger.defaults({
+    markers: false
+});
+
+
   // Smooth scroll testi
   let smoother = ScrollSmoother.create({
     smooth: 1.2,
