@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         start: "top 85%",
         //scrub: 1, scroll-zoom!
         toggleActions: "play none none none",
-        markers: true
+        markers: false
       }
     });
   });

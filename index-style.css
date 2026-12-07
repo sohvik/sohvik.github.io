@@ -85,6 +85,110 @@ html {
 
 
 
+
+
+
+
+
+/* Duo Color Palette - cover-kuva */
+
+.coverPhoto {
+    position: relative;
+    width: 100%;
+    max-width: 560px; /* Rajoittaa kuvan enimmäisleveyden */
+    margin: 0 auto;   /* Keskittää kuvan sarakkeessa */
+    overflow: hidden;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.coverPhoto-link {
+    position: relative;
+    display: block;
+    width: 100%;
+    line-height: 0;
+    overflow: hidden;
+    border-radius: inherit;
+}
+
+.coverPhoto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-radius: inherit;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Teksti ja tumma tausta kuvan päällä */
+
+.coverPhoto-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    line-height: normal;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.coverPhoto-overlay span {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.coverPhoto-overlay i {
+    transition: transform 0.3s ease;
+}
+
+/* Hover-efektit */
+
+.coverPhoto:hover img {
+    transform: scale(1.04);
+    filter: grayscale(50%);
+}
+
+.coverPhoto:hover .coverPhoto-overlay {
+    opacity: 1;
+}
+
+.coverPhoto:hover .coverPhoto-overlay i {
+    transform: translateX(5px);
+}
+
+/* Kosketusnäytöillä teksti näkyy ilman hoveria */
+
+@media (hover: none) {
+    .coverPhoto-overlay {
+        opacity: 1;
+        background: rgba(0, 0, 0, 0.2);
+    }
+}
+
+/* Mobiilinäytöt */
+
+@media (max-width: 767px) {
+    .coverPhoto {
+        max-width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
 .video-wrapper-inframes .project-section{
     position: relative;
     z-index: 1;
@@ -219,4 +323,49 @@ video {
 
 .index-product:hover .video-overlay {
     opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* DUO COLOR PALETTE - KUVAN LEVEYDEN RAJOITUS */
+
+.project-section .col-lg-8 {
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-section .coverPhoto {
+    position: relative;
+    width: 100% !important;
+    max-width: 560px !important;
+    min-width: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.project-section .coverPhoto-link {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.project-section .coverPhoto img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain;
 }

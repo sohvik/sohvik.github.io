@@ -2,6 +2,8 @@
 
 /* GSAP loppuu */
 
+/* Hero -testi */
+
 
 /* Reset & Base */
 html {
@@ -86,6 +88,15 @@ a {
       rgba(130, 130, 250, 0.2) 10%,
       transparent 100%);*/
 
+}
+
+#herologo {
+  color: #3d10e2 !important;;
+}
+
+#herologo:hover {
+  color: #b83a1e !important;;
+  transition: 0.3s;
 }
 
 .myProjects {
